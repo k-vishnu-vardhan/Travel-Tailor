@@ -1,0 +1,77 @@
+.profile-page {
+  background: linear-gradient(180deg, #e3f2fd, #ffffff);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 350px;
+  animation: fadeIn 0.8s ease;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #0077b6;
+  margin-bottom: 20px;
+  object-fit: cover;
+}
+
+.profile-card h2 {
+  color: #004d80;
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.profile-card p {
+  color: #555;
+  margin-bottom: 25px;
+  font-size: 15px;
+}
+
+.profile-actions button {
+  display: block;
+  width: 100%;
+  background: #0077b6;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  margin: 10px 0;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.profile-actions button:hover {
+  background: #005f8f;
+  transform: scale(1.03);
+}
+
+.logout-btn {
+  background: #ff4d4d;
+}
+
+.logout-btn:hover {
+  background: #cc0000;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

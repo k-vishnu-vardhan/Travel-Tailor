@@ -1,0 +1,41 @@
+.destinations-page {
+  background: #f5f9ff;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.destinations-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  padding: 100px 60px;
+  justify-items: center;
+}
+
+.destination-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  width: 230px;
+  height: 200px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.destination-card:hover {
+  transform: translateY(-5px);
+}
+
+.destination-card img {
+  width: 100%;
+  height: 70%;
+  object-fit: cover;
+}
+
+.card-text {
+  padding: 10px;
+  font-weight: 600;
+  color: #003366;
+}

@@ -1,0 +1,128 @@
+/* Page layout */
+.dashboard-container {
+  padding-top: 100px;
+  min-height: 100vh;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+
+  /* ✅ Beautiful fixed background */
+  background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e")
+    no-repeat center center/cover;
+  background-attachment: fixed;
+}
+
+/* Transparent overlay to make text readable */
+.dashboard-content {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  padding: 50px 40px;
+  margin: 40px auto;
+  width: 90%;
+  max-width: 1100px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+}
+
+.content-box h2 {
+  font-size: 28px;
+  color: #004d80;
+}
+
+.content-box p {
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* ✅ Stylish search bar */
+.search-bar {
+  width: 70%;
+  max-width: 420px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: 2px solid #0077b6;
+  outline: none;
+  font-size: 15px;
+  margin-bottom: 35px;
+  transition: all 0.3s ease;
+}
+
+.search-bar:focus {
+  border-color: #004d80;
+  box-shadow: 0 0 8px rgba(0, 119, 182, 0.4);
+}
+
+/* ✅ Options grid - symmetrical and compact */
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  justify-items: center;
+  align-items: center;
+  gap: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ✅ Destination option cards */
+.option-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px 10px;
+  font-size: 17px;
+  font-weight: 500;
+  width: 180px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #004d80;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.option-card:hover {
+  transform: scale(1.05);
+  background: #0077b6;
+  color: white;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+.multi-search {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.multi-search input,
+.multi-search select {
+  padding: 10px 15px;
+  border: 1.5px solid #0077b6;
+  border-radius: 8px;
+  outline: none;
+  width: 200px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.multi-search input:focus,
+.multi-search select:focus {
+  border-color: #004d80;
+  box-shadow: 0 0 5px rgba(0, 119, 182, 0.3);
+}
+
+.search-btn {
+  background: #0077b6;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+  background: #005f8f;
+  transform: scale(1.05);
+}

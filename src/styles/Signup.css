@@ -1,0 +1,38 @@
+.signup-page {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1493558103817-58b2924bce98?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb")
+    no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-container {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  width: 350px;
+}
+
+.signup-container h1 {
+  color: #009966;
+}
+
+.signup-container input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.signup-container button {
+  background: #009966;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+}

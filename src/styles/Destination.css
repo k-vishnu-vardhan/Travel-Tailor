@@ -1,0 +1,255 @@
+.destinations-page {
+  padding-top: 100px;
+  background: #f5faff;
+  min-height: 100vh;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.dest-title {
+  font-size: 28px;
+  color: #004d80;
+}
+
+.dest-subtitle {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.dest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 0 40px 40px;
+}
+
+.dest-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.dest-card:hover {
+  transform: scale(1.03);
+}
+
+.dest-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.dest-card h3 {
+  color: #004d80;
+  margin: 12px 0 5px;
+}
+
+.dest-card p {
+  padding: 0 15px;
+  color: #444;
+  font-size: 14px;
+  min-height: 45px;
+}
+
+.explore-btn {
+  display: inline-block;
+  background: #0077b6;
+  color: white;
+  padding: 8px 16px;
+  margin: 15px 0;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.explore-btn:hover {
+  background: #005f8f;
+}
+
+/* --- Destination Detail Page --- */
+
+.destination-page {
+  padding-top: 100px; /* ✅ keeps navbar from covering top content */
+  position: relative;
+  z-index: 1; /* ✅ keeps destination content under navbar */
+  background: #ffffff;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.destination-banner {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 0 0 20px 20px;
+  position: relative;
+  z-index: 0; /* ✅ stays behind navbar */
+}
+
+
+.destination-info {
+  max-width: 800px;
+  margin: 30px auto;
+  text-align: left;
+  background: #f8f9fa;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.destination-info h2 {
+  color: #004d80;
+}
+
+.destination-info h3 {
+  color: #0077b6;
+  margin-top: 20px;
+}
+
+.destination-info p {
+  margin: 10px 0;
+  color: #333;
+}
+
+.destination-info ul {
+  list-style: none;
+  padding-left: 20px;
+}
+
+.destination-info li {
+  margin-bottom: 6px;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  color: #0077b6;
+}
+.buttons-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.plan-btn {
+  background: #0077b6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.plan-btn:hover {
+  background: #005f8f;
+  transform: scale(1.05);
+}
+.destination-page {
+  background: linear-gradient(180deg, #e3f2fd 0%, #ffffff 100%);
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  padding-bottom: 50px;
+}
+
+.destination-banner {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 0 0 25px 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.destination-banner::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.4), transparent);
+}
+
+.destination-info {
+  max-width: 900px;
+  margin: -60px auto 0 auto;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  text-align: left;
+  position: relative;
+  z-index: 5;
+}
+
+.destination-info {
+  h2 {
+  color: #004d80;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+ p {
+  color: #444;
+  line-height: 1.6;
+}
+
+}
+/* .destination-info */
+
+.destination-info h3 {
+  color: #0077b6;
+  margin-top: 25px;
+  font-size: 20px;
+}
+
+.destination-info ul {
+  list-style: none;
+  padding-left: 20px;
+}
+
+.destination-info li {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.buttons-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.back-btn,
+.plan-btn {
+  background: #0077b6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.back-btn:hover,
+.plan-btn:hover {
+  background: #005f8f;
+  transform: scale(1.05);
+}
+
+.plan-btn {
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0, 119, 182, 0.3);
+}
+
+.not-found {
+  text-align: center;
+  padding-top: 150px;
+  font-size: 18px;
+  color: #333;
+}
